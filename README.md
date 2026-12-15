@@ -1,5 +1,5 @@
 # DriveSafe Calgary
-*Real-time traffic incident monitoring and visualization for Calgary*
+*Real-time traffic incident monitoring and visualization for the City of Calgary*
 
 **🌐 [View Live Application](https://www.drivesafecalgary.ca/)**
 
@@ -17,14 +17,14 @@
 DriveSafe Calgary is a full-stack web app that shows what is happening on Calgary's roads right now. It pulls live traffic incident data from the City of Calgary's Open Data portal, cleans it, caches it, and shows it on an interactive 3D map next to a searchable list of the past week's incidents. Pick an incident and the app finds the closest traffic cameras so you can see the road for yourself.
 
 ## Features
-* **Live 3D Traffic Map** - MapLibre GL map with 3D buildings/tilt and clickable incident markers. The map only shows incidents from **today**.
-* **Weekly Traffic Incidents List** - every incident from the last **7 days**, newest first, under a "Weekly Traffic Incidents" title above the search bar.
-* **Nearby Traffic Cameras** - the closest camera feeds to the selected incident, with next/prev navigation.
+* **Live 3D Traffic Map** - MapLibre GL map with 3D buildings/tilt and clickable incident markers. The map only shows incidents from **today**
+* **Weekly Traffic Incidents List** - every incident from the last **7 days**, newest first, under a "Weekly Traffic Incidents" title above the search bar
+* **Nearby Traffic Cameras** - the closest camera feeds to the selected incident, with next/prev navigation
 
 ## How It Works
 
-1. A background thread on the backend downloads the latest incidents every 25 seconds.
-2. Each record is cleaned, filtered to Calgary and to the last 7 days, and sorted newest first.
+1. A background thread on the backend downloads the latest incidents every 25 seconds
+2. Each record is cleaned, filtered to Calgary and to the last 7 days, and sorted newest first
 3. The full list is stored in **Redis** (and in memory as a backup) and pushed into **Elasticsearch** for search
 4. The frontend calls the backend every 30 seconds, filters what goes on the map to today, and renders the list
 
