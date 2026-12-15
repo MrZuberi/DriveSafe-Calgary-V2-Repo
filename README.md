@@ -3,6 +3,10 @@
 
 **🌐 [View Live Application](https://www.drivesafecalgary.ca/)**
 
+<p align="center">
+  <img src="Images/image1.png" alt="DriveSafe Calgary" width="800" />
+</p>
+
 ## What Is This Project?
 DriveSafe Calgary is a full-stack web app that shows what is happening on Calgary's roads right now. It pulls live traffic incident data from the City of Calgary's Open Data portal, cleans it, caches it, and shows it on an interactive 3D map next to a searchable list of the past week's incidents. Pick an incident and the app finds the closest traffic cameras so you can see the road for yourself.
 
