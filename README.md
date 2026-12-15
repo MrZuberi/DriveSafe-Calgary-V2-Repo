@@ -4,15 +4,13 @@
 **🌐 [View Live Application](https://www.drivesafecalgary.ca/)**
 
 <p align="center">
-  <img src="Images/image2.png" alt="DriveSafe Calgary incident and cameras view" width="800" />
-</p>
-
-<p align="center">
   <img src="Images/image1.png" alt="DriveSafe Calgary" width="800" />
 </p>
 
 <p align="center">
-  <img src="Images/image3.png" alt="DriveSafe Calgary screenshot" width="800" />
+  <img src="Images/image2.png" alt="DriveSafe Calgary incident and cameras view" width="49%" />
+  &nbsp;
+  <img src="Images/image3.png" alt="DriveSafe Calgary screenshot" width="49%" />
 </p>
 
 ## What Is This Project?
